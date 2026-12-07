@@ -1,0 +1,7 @@
+set.seed(100)
+x = rnorm(240, 5*sin((1:240)/12*2*pi),2)
+par(mfrow=c(1,3))
+par("mar"=c(5, 5, 4, 2))
+plot(x, type="l", main="sim", cex.main=2, cex.lab=2, cex.axis=2, xlab="Time", ylab="Sim")
+acf(x, main="Acf", cex.main=2, cex.lab=2, cex.axis=2)
+pacf(x, main="p-Acf", cex.main=2, cex.lab=2, cex.axis=2)
